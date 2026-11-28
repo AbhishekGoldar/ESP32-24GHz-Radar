@@ -8,6 +8,6 @@ created_at: "2026-11-28"
 
 # November 28: Got the idea and Started the project
 
-Started Finding the Components and made the Code Mostly using AI and made the README.md file 
+Started Finding the Components on multiple Websites took longer than expected. could not find the ESP32 S3 so decided to check Alibaba found it there but it would take 20-30 days to arrive. And made the Code Mostly using AI and made the README.md file 
 
 **Total time spent: 3 hours**
