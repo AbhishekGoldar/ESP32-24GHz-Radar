@@ -34,19 +34,19 @@ target markers on the OLED.
 
   OLED   ESP32-S3
   ------ ----------
-  VCC    3.3 V
-  GND    GND
-  SDA    GPIO 8
-  SCL    GPIO 9
+  VCC --> 3.3 V
+  GND --> GND
+  SDA --> GPIO 8
+  SCL --> GPIO 9
 
 ### HLK-LD2450 → ESP32-S3
 
   LD2450   ESP32-S3
   -------- -------------------
-  VCC      5 V supply
-  GND      Common GND
-  TX       GPIO 17 (UART RX)
-  RX       GPIO 18 (UART TX)
+  VCC  -->  5 V supply
+  GND  --> Common GND
+  TX   -->  GPIO 17 (UART RX)
+  RX   -->  GPIO 18 (UART TX)
 
 **Electrical safety:** ESP32-S3 GPIO uses 3.3 V logic. Never apply 5 V
 to an ESP32-S3 GPIO. Check the exact radar breakout-board power
@@ -64,14 +64,14 @@ board.
 
   Setting            Value
   ------------------ -------------------
-  OLED controller    SSD1306
-  OLED resolution    128×64
-  OLED I²C address   `0x3C`
-  OLED SDA / SCL     GPIO 8 / GPIO 9
-  Radar UART         UART2
-  Radar baud rate    256000
-  Radar RX / TX      GPIO 17 / GPIO 18
-  UART format        8N1
+  OLED controller --> SSD1306
+  OLED resolution --> 128×64
+  OLED I²C address--> `0x3C`
+  OLED SDA / SCL  --> GPIO 8 / GPIO 9
+  Radar UART     -->  UART2
+  Radar baud rate --> 256000
+  Radar RX / TX  -->  GPIO 17 / GPIO 18
+  UART format    -->  8N1
 
 If the OLED does not respond at `0x3C`, scan the I²C bus and update the
 address in the sketch.
