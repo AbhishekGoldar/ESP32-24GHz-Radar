@@ -56,6 +56,10 @@ target markers on the OLED.
   RX   -->  GPIO 18 (UART TX)
   
 
+![Components](Components/ESP32S3_LD2450_OLED_Connection_Diagram-1.svg)
+
+
+
 **Electrical safety:** ESP32-S3 GPIO uses 3.3 V logic. Never apply 5 V
 to an ESP32-S3 GPIO. Check the exact radar breakout-board power
 requirements, and connect the radar and ESP32-S3 grounds together.
@@ -88,6 +92,12 @@ board.
   
   UART format    -->  8N1
   
+
+
+BOM
+---
+![Components](Radar_Project_BOM.csv)
+
 
 If the OLED does not respond at `0x3C`, scan the I²C bus and update the
 address in the sketch.
