@@ -134,8 +134,3 @@ and 1 stop bit (8N1)**.
 -   Make radar range and screen scaling configurable.
 -   Improve UART frame synchronization and data validation.
 -   Upgrade to a colour TFT for a more detailed interface.
-
-## License
-
-Choose and add a license before distributing or reusing this project
-publicly.
