@@ -1,0 +1,10 @@
+Item No.,Component,Specification / Description,Quantity,Unit Price (INR),Line Total (INR),Unit Price (USD),Line Total (USD),Purchase Link
+1,ESP32-S3,ESP32-S3 N16R8 development board,1,500,500,5,5,https://www.alibaba.com/x/19CrzP?ck=pdp
+2,HLK-LD2450,24 GHz mmWave radar module,1,900,900,9,9,https://robu.in/product/hi-link-hlk-ld2450
+3,0.96-inch OLED,SSD1306 white OLED display module; verify controller variant,1,200,200,2,2,https://robu.in/product/0-96-inch-ssd1306-white-oled-display-module
+4,Zero PCB,"Single-side prototype paper copper universal PCB, 9 Ã 15 cm",1,50,50,0.5,0.5,https://robu.in/product/single-side-prototype-paper-copper-pcb-universal-experiment-matrix-circuit-board-9x15cm
+5,Female headers,"40 X 1 female berg strip, 2.54 mm pitch",2,12,24,0.12,0.24,https://robocraze.com/products/40x1-female-berg-strip?variant=40192367689881&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_source=googleads&utm_medium=ppc&utm_campaign=24427476646&utm_content=_&utm_term=&campaignid=24427476646&adgroupid=&campaign=24427476646&gad_source=1&gad_campaignid=24421821569&gclid=CjwKCAiAlKrYBhBuEiwA4o3xo0LckEnOo4awRpW1E1f1cu-WNcJ5jlwrlMNrSEUgRtB-MZrzpd75JxoC3DcQAvD_BwE
+Delivery Changes,,,,~100rs For Robu and 100rs for RoboCraze,,~$1 for Robu and ~$1 for RoboCraze,,
+Known-price subtotal,,,,,1674+200,,16.74+2,
+,,,,,,,,
+Grand total,,,,,1874,,18.74,
