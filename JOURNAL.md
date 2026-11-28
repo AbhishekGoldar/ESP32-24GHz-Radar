@@ -12,4 +12,8 @@ Started Finding the Components on multiple Websites took longer than expected. c
 
 ![Components](Components/Alibaba_ESP32S3.jpg)
 
+![Components](Components/oled.jpg)
+
+![Components](Components/Radar.jpg)
+
 **Total time spent: 3 hours**
