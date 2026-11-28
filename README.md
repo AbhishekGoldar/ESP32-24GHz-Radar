@@ -96,9 +96,9 @@ board.
 
 BOM
 ---
-![Components](Radar_Project_BOM.csv)
+!(Radar_Project_BOM.csv)
 
-
+---
 If the OLED does not respond at `0x3C`, scan the I²C bus and update the
 address in the sketch.
 
